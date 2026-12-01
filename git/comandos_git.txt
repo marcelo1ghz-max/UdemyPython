@@ -1,0 +1,7 @@
+PS E:\Udemy\Python> git status
+PS E:\Udemy\Python> git init
+PS E:\Udemy\Python> git add .    
+PS E:\Udemy\Python> git commit -m "Marcelo1ghz-Max"                
+PS E:\Udemy\Python> git branch -M main             
+PS E:\Udemy\Python> git remote add origin https://github.com/marcelo1ghz-max/UdemyPython.git
+PS E:\Udemy\Python> git push -u origin main  
